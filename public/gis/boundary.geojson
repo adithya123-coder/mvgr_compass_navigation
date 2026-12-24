@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "MVGR College of Engineering" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [83.4025, 18.0555],
+          [83.4095, 18.0555],
+          [83.4095, 18.0645],
+          [83.4025, 18.0645],
+          [83.4025, 18.0555]
+        ]]
+      }
+    }
+  ]
+}

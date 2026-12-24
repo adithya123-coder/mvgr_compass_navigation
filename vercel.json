@@ -1,0 +1,14 @@
+{
+  "buildCommand": "vite build",
+  "installCommand": "npm install",
+  "framework": null,
+  "headers": [
+    {
+      "source": "/gis/(.*)",
+      "headers": [
+        { "key": "Content-Type", "value": "application/geo+json" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ]
+}
